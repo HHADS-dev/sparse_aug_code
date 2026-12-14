@@ -5,7 +5,7 @@ It builds the augmented training set used in the report: copies of dense ships a
 farther away on the water surface and resampled on the Ouster OS1-64 beam grid, so that the training
 set has more few-point objects. Test frames are never changed.
 
-**Teaser video (about 3 minutes):** [Google Drive](https://drive.google.com/file/d/1qPZ9LZqV3SAXWF7d-zIYMh0WazWYOIH9/view?usp=sharing)
+**Teaser video (about 3 minutes):** [Google Drive](https://drive.google.com/file/d/1xdqRDNeQvOhNkasIdxENsIdggLmqoP0A/view?usp=sharing)
 
 ## What is here
 
